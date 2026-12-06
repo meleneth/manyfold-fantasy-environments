@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "id": "fantasy_environments",
+  "assets": "assets",
+  "exports": [
+    "model:cactus",
+    "model:crystal",
+    "model:monolith",
+    "model:oak",
+    "model:reeds",
+    "model:rock",
+    "texture:materials/ground"
+  ],
+  "license": "LICENSE.md",
+  "provenance": "PROVENANCE.md",
+  "description": "Reusable fantasy scenery and a tileable ground texture"
+}
